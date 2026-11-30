@@ -2,7 +2,7 @@
 (France), kaufDA (Allemagne) et Tiendeo (Espagne).
 
 Lancé par .github/workflows/catalogues.yml. Écrit catalogues/bonial.json,
-lu par la version web de Panier Économique (un navigateur ne peut pas lire
+lu par la version web de Pub tracker (un navigateur ne peut pas lire
 bonial.fr directement depuis une autre adresse).
 """
 import datetime
@@ -82,7 +82,7 @@ NEXT = re.compile(
 def telecharger(url):
     requete = urllib.request.Request(
         url,
-        headers={'User-Agent': 'Mozilla/5.0 (compatible; PanierEco/1.0)',
+        headers={'User-Agent': 'Mozilla/5.0 (compatible; PubTracker/1.0)',
                  'Accept': 'text/html'})
     with urllib.request.urlopen(requete, timeout=30) as r:
         return r.read().decode('utf-8')
@@ -150,7 +150,7 @@ VISIONNEUSE = {
 def telecharger_json(url):
     requete = urllib.request.Request(
         url,
-        headers={'User-Agent': 'Mozilla/5.0 (compatible; PanierEco/1.0)',
+        headers={'User-Agent': 'Mozilla/5.0 (compatible; PubTracker/1.0)',
                  'Accept': 'application/json'})
     with urllib.request.urlopen(requete, timeout=30) as r:
         return json.loads(r.read().decode('utf-8'))

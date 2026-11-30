@@ -1,5 +1,5 @@
 # Met à jour catalogues/bonial.json (catalogues et offres des enseignes)
-# pour la version web de Panier Économique, toutes les 6 heures.
+# pour la version web de Pub tracker, toutes les 6 heures.
 name: Catalogues des enseignes
 
 on:

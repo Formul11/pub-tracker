@@ -1,6 +1,6 @@
 {
-    "name": "Panier Éco",
-    "short_name": "Panier Éco",
+    "name": "Pub tracker",
+    "short_name": "Pub tracker",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#F5F8F0",
