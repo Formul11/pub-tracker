@@ -43053,7 +43053,7 @@ if(m.b!==200){q=!1
 s=1
 break}k=m
 l=B.q.aL(A.Ag(A.A9(k.e)).d9(k.w))
-k=J.bq(l)!==0&&!J.e(l,"20261207221517")
+k=J.bq(l)!==0&&!J.e(l,"20261208200037")
 q=k
 s=1
 break
@@ -140362,10 +140362,10 @@ g=Date.now()
 s=A.o("Tous droits r\xe9serv\xe9s.",B.t)
 r=k.c
 r.toString
-f.push(new A.am(B.a2F,A.E("\xa9 "+A.fo(new A.ba(g,0,!1))+" Eric Acker. "+s,j,j,j,A.U(r).ok.Q,B.bv,j),j))
+f.push(new A.am(B.a2F,A.E("\xa9 "+A.fo(new A.ba(g,0,!1))+" Pub tracker by Eric Acker. "+s,j,j,j,A.U(r).ok.Q,B.bv,j),j))
 g=k.c
 g.toString
-f.push(new A.am(B.a2D,A.E("Version 20261207221517",j,j,j,A.U(g).ok.Q,B.bv,j),j))
+f.push(new A.am(B.a2D,A.E("Version 20261208200037",j,j,j,A.U(g).ok.Q,B.bv,j),j))
 return A.pR(f,j,B.fT,j,!1)},
 aLd(a7){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4=this,a5=null,a6=a7.h(0,"price")
 if(typeof a6=="number")s=a6
@@ -140429,7 +140429,7 @@ d=p?A.o("Ajouter au panier",B.t):A.o("Seuls les prix en EUR sont comparables",B.
 return A.i5(!1,a5,a5,a5,!0,a5,a5,!0,!0,m,a5,a5,a5,a5,a5,!1,a5,a5,a5,a5,a5,r,a5,c,a5,A.cb(A.b([n,A.jB(a5,a5,a5,B.B3,a5,a5,p?new A.aPi(a4,k,j,h,a7,l,s,i):a5,a5,a5,a5,d)],b),B.Y,B.Q,B.az,0),a5)},
 M(a8){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d="Historique du panier",c="Param\xe8tres",b="Ajouter le prix",a="horsMagasinFavoris",a0="Copier le message, puis le coller",a1="assets/images/menu_principal.png",a2="assets/images/historique.png",a3="assets/images/parametres.png",a4=B.q.aL(f.k2),a5=f.f,a6=a5===0,a7=a6?108:e
 if(a6){a5=t.p
-a5=A.cb(A.b([A.pG("assets/images/logo_pub_tracker.png",384,e,96,96),B.lb,new A.ik(1,B.dk,A.bN(A.b([A.E(A.o("Pub tracker",B.t),e,B.aV,e,e,e,e),A.E("\xa9 "+A.fo(new A.ba(Date.now(),0,!1))+" Eric Acker",e,B.aV,e,A.U(a8).ok.Q,e,e)],a5),B.aG,B.Q,B.az),e)],a5),B.Y,B.Q,B.az,0)}else{switch(a5){case 1:a5=A.o(d,B.t)
+a5=A.cb(A.b([A.pG("assets/images/logo_pub_tracker.png",384,e,96,96),B.lb,new A.ik(1,B.dk,A.bN(A.b([A.E(A.o("Pub tracker",B.t),e,B.aV,e,e,e,e),A.E("\xa9 "+A.fo(new A.ba(Date.now(),0,!1))+" Pub tracker by Eric Acker",e,B.aV,e,A.U(a8).ok.Q,e,e)],a5),B.aG,B.Q,B.az),e)],a5),B.Y,B.Q,B.az,0)}else{switch(a5){case 1:a5=A.o(d,B.t)
 break
 default:a5=A.o(c,B.t)
 break}a5=A.E(a5,e,e,e,e,e,e)}s=t.p
